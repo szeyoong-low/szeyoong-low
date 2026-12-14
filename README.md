@@ -1,17 +1,18 @@
-Hi, I’m Sze Yoong **Low**, a software engineer based in London, U.K.
+Hi, I’m Sze Yoong **Low**, a software and site reliability engineer based in London, U.K.
 
 ### Education
 - **Imperial College London**: BEng Computing, 2025-2028
 
 ### Work experience
+- **[QRT](https://www.qube-rt.com/)**: Quantitative Technology Intern (Incoming), 2027
 - **[Maxis](https://www.maxis.com.my/en/about-maxis/)**: AI Automation Software Engineering Intern, 2026
 - **[Boston Consulting Group (BCG)](https://www.bcg.com/)**: Case Team Assistant, 2025
 
 ### Projects
-- **[Canary](https://github.com/szeyoong-low/canary)**: [Agentic Jupyter Notebook](https://canary.markets/) for building interactive analyst reports
+- **[Canary](https://github.com/szeyoong-low/canary)** (retired): [Agentic Jupyter Notebook](https://canary.markets/) for building interactive analyst reports
 - **[3D Cellular Automata Simulation Engine](https://github.com/szeyoong-low/3D-Cellular-Automata)**: GPU acceleration, voxel optimisations
 - **[Imperial's First Order Robotics team](https://github.com/First-Order-RoboCup-SSL)**: Real-time digital signal processing for autonomous robots. Built [Kalman filters](https://github.com/First-Order-RoboCup-SSL/Utama-Core/pull/101).
-- **[Food-4BigTots](https://github.com/szeyoong-low/Food-4BigTots)**: Full-stack Flask [web app](https://www.food-4bigtots.xyz/), a revamp of my mum’s food blog [Food-4Tots](https://food-4tots.com/)
+- **[Food-4BigTots](https://github.com/szeyoong-low/Food-4BigTots)** (retired): Full-stack Flask web app, a revamp of my mum’s food blog [Food-4Tots](https://food-4tots.com/)
 
 ### Skills and technologies
 - **Programming**: C, Kotlin, Java, Python, TypeScript, Haskell
