@@ -4,7 +4,7 @@ Hi, I’m Sze Yoong **Low**, a software and site reliability engineer based in L
 - **Imperial College London**: BEng Computing, 2025-2028
 
 ### Work experience
-- **[QRT](https://www.qube-rt.com/)**: Quantitative Technology Intern (Incoming), 2027
+- **[Qube Research and Technology (QRT)](https://www.qube-rt.com/)**: Quantitative Technology Intern (Incoming), 2027
 - **[Maxis](https://www.maxis.com.my/en/about-maxis/)**: AI Automation Software Engineering Intern, 2026
 - **[Boston Consulting Group (BCG)](https://www.bcg.com/)**: Case Team Assistant, 2025
 
