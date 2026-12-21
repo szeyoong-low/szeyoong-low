@@ -9,6 +9,7 @@ Hi, I’m Sze Yoong **Low**, a software and site reliability engineer based in L
 - **[Boston Consulting Group (BCG)](https://www.bcg.com/)**: Case Team Assistant, 2025
 
 ### Projects
+- **[Project 99](https://github.com/szeyoong-low/project-99)**: A grassroots initiative to help Imperial Computing achieve enterprise-grade site reliability
 - **[Canary](https://github.com/szeyoong-low/canary)** (retired): [Agentic Jupyter Notebook](https://canary.markets/) for building interactive analyst reports
 - **[3D Cellular Automata Simulation Engine](https://github.com/szeyoong-low/3D-Cellular-Automata)**: GPU acceleration, voxel optimisations
 - **[Imperial's First Order Robotics team](https://github.com/First-Order-RoboCup-SSL)**: Real-time digital signal processing for autonomous robots. Built [Kalman filters](https://github.com/First-Order-RoboCup-SSL/Utama-Core/pull/101).
@@ -16,9 +17,9 @@ Hi, I’m Sze Yoong **Low**, a software and site reliability engineer based in L
 
 ### Skills and technologies
 - **Programming**: C, Kotlin, Java, Python, TypeScript, Haskell
-- **Infrastructure and DevOps**: AWS, Terraform, Docker, Cloudflare Workers, GitHub Actions, Bash, PowerShell
-- **Full-stack web development**: FastAPI, Express.js, Flask, LangGraph, Auth0, React, React Router, TanStack
-- **Databases and analytics**: PostgreSQL, MySQL, SQLite, Polars, Pandas, NumPy, Matplotlib, Apache ECharts, Excel
+- **Infrastructure and DevOps**: AWS, Terraform, Docker, Cloudflare Workers, GitHub Actions, Bash, Linux
+- **Full-stack web development**: FastAPI, Express.js, Flask, LangGraph, Okta Auth0, React, React Router, TanStack
+- **Databases and analytics**: PostgreSQL, MySQL, SQLite, Polars, Pandas, NumPy, Matplotlib, Prometheus, Grafana
 - **Native languages**: Mandarin Chinese, Cantonese, Bahasa Melayu
 
 ### Resume and contact details
