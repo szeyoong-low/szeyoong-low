@@ -17,8 +17,8 @@ Hi, I’m Sze Yoong **Low**, a software and site reliability engineer based in L
 
 ### Skills and technologies
 - **Programming**: C, Kotlin, Java, Python, TypeScript, Haskell
-- **Infrastructure and DevOps**: AWS, Terraform, Docker, Cloudflare Workers, GitHub Actions, Bash, Linux
-- **Full-stack web development**: FastAPI, Express.js, Flask, LangGraph, Okta Auth0, React, React Router, TanStack
+- **Infrastructure**: AWS, Azure, Terraform, OpenTofu, Docker, Cloudflare, GitHub Actions, Bash, Linux
+- **Full-stack web development**: FastAPI, Express.js, Flask, Caddy, LangGraph, Okta Auth0, React, TanStack
 - **Databases and analytics**: PostgreSQL, MySQL, SQLite, Polars, Pandas, NumPy, Matplotlib, Prometheus, Grafana
 - **Native languages**: Mandarin Chinese, Cantonese, Bahasa Melayu
 
